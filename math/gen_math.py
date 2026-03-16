@@ -21,7 +21,7 @@ def parse_bullets(sentence):
             bullets.append(bullet)
 
     return bullets
-
+ 
 
 def generate_answer(answer_context):
     try:
